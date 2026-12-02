@@ -1,0 +1,16 @@
+test_bool (test_check.Tests.test_bool) ... ok
+test_changed_data (test_check.Tests.test_changed_data) ... ok
+test_duplicate_json (test_check.Tests.test_duplicate_json) ... ok
+test_empty_manifest (test_check.Tests.test_empty_manifest) ... ok
+test_extra_claim (test_check.Tests.test_extra_claim) ... ok
+test_missing_claim (test_check.Tests.test_missing_claim) ... ok
+test_nonfinite (test_check.Tests.test_nonfinite) ... ok
+test_published_statistics (test_check.Tests.test_published_statistics) ... ok
+test_repeatability (test_check.Tests.test_repeatability) ... ok
+test_traversal (test_check.Tests.test_traversal) ... ok
+test_wrong_value (test_check.Tests.test_wrong_value) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.008s
+
+OK

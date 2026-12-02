@@ -1,0 +1,105 @@
+{
+  "source": "Anscombe (1973), doi:10.1080/00031305.1973.10478966; public data distributed with plotnine",
+  "inputs": {
+    "analysis.py": "95c6bdfe936f7769e7d91cf623bda81f12d51b0c8ea6d5bdfb5c20b68b9e92c6",
+    "anscombe.csv": "ecbbb63205c76ebe7e8864a504471158a04ae85ff8f695337a23aa7f33e4e56b"
+  },
+  "claims": {
+    "I.n": {
+      "value": 11,
+      "absolute_tolerance": 0
+    },
+    "I.mean_x": {
+      "value": 9,
+      "absolute_tolerance": 0
+    },
+    "I.mean_y": {
+      "value": 7.5,
+      "absolute_tolerance": 0.005
+    },
+    "I.slope": {
+      "value": 0.5,
+      "absolute_tolerance": 0.001
+    },
+    "I.intercept": {
+      "value": 3,
+      "absolute_tolerance": 0.005
+    },
+    "I.r": {
+      "value": 0.816,
+      "absolute_tolerance": 0.001
+    },
+    "II.n": {
+      "value": 11,
+      "absolute_tolerance": 0
+    },
+    "II.mean_x": {
+      "value": 9,
+      "absolute_tolerance": 0
+    },
+    "II.mean_y": {
+      "value": 7.5,
+      "absolute_tolerance": 0.005
+    },
+    "II.slope": {
+      "value": 0.5,
+      "absolute_tolerance": 0.001
+    },
+    "II.intercept": {
+      "value": 3,
+      "absolute_tolerance": 0.005
+    },
+    "II.r": {
+      "value": 0.816,
+      "absolute_tolerance": 0.001
+    },
+    "III.n": {
+      "value": 11,
+      "absolute_tolerance": 0
+    },
+    "III.mean_x": {
+      "value": 9,
+      "absolute_tolerance": 0
+    },
+    "III.mean_y": {
+      "value": 7.5,
+      "absolute_tolerance": 0.005
+    },
+    "III.slope": {
+      "value": 0.5,
+      "absolute_tolerance": 0.001
+    },
+    "III.intercept": {
+      "value": 3,
+      "absolute_tolerance": 0.005
+    },
+    "III.r": {
+      "value": 0.816,
+      "absolute_tolerance": 0.001
+    },
+    "IV.n": {
+      "value": 11,
+      "absolute_tolerance": 0
+    },
+    "IV.mean_x": {
+      "value": 9,
+      "absolute_tolerance": 0
+    },
+    "IV.mean_y": {
+      "value": 7.5,
+      "absolute_tolerance": 0.005
+    },
+    "IV.slope": {
+      "value": 0.5,
+      "absolute_tolerance": 0.001
+    },
+    "IV.intercept": {
+      "value": 3,
+      "absolute_tolerance": 0.005
+    },
+    "IV.r": {
+      "value": 0.816,
+      "absolute_tolerance": 0.001
+    }
+  }
+}
